@@ -25,8 +25,10 @@ content:
     view:
       primary: slug
       fields: [slug, title, date, published]
-      sort: date
-      order: desc
+      sort: [date]
+      default:
+        sort: date
+        order: desc
     fields:
 
       - name: slug
