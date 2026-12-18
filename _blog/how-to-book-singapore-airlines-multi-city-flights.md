@@ -4,8 +4,8 @@ title: How to Book Singapore Airlines Multi-City Flights?
 meta_title: How to Book Singapore Airlines Multi-City Flights?
 description: >-
   Arrange a gateway for multiple destinations using Singapore Airlines
-  Multi-city option facility in a single booking credential. Learn booking steps
-  & more.
+  Multi-city facility in a single booking credential. Learn booking steps &
+  more.
 date: 2026-12-18
 author: Airlines Group Travel
 image: /assets/img/singapore airlines multi city.png
